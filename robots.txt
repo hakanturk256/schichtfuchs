@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hakanturk256.github.io/schichtfuchs/sitemap.xml
