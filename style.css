@@ -16,3 +16,5 @@ footer{max-width:44rem;margin:20px auto 0;color:var(--leise);font-size:.94rem}
 footer a{color:var(--leise)}
 a.knopf{display:inline-block;background:var(--akzent);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700}
 @media (prefers-color-scheme:dark){a.knopf{color:#161a16}}
+.leise{color:var(--leise);font-size:.94rem;margin-top:.2em}
+main img{display:block;height:60px;width:auto}
