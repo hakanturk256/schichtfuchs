@@ -1,6 +1,6 @@
 # Schichtfuchs – Dienstplan-App
 
-## 👉 [Zur Webseite](https://hakanturk256.github.io/schichtfuchs/)
+## 👉 [Zur Webseite](https://schichtfuchs-dienstplan.de/)
 
 ## 👉 [Im Google Play Store laden](https://play.google.com/store/apps/details?id=de.schichtplan.automatik)
 
