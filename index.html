@@ -4,81 +4,114 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schichtfuchs – Dienstplan-App: Schichtplan automatisch erstellen</title>
-<meta name="description" content="Schichtfuchs erstellt den Dienstplan für dein Team automatisch: Ruhezeiten, Pausen, Urlaub und Wünsche inklusive. Für Handel, Gastro und Pflege. Kostenlos, offline, ohne Login. Android.">
+<meta name="description" content="Schichtfuchs erstellt den Dienstplan für dein Team automatisch: Ruhezeiten, Pausen, Urlaub und Wünsche inklusive. Für Handel, Gastro und Pflege. Kostenlos, offline, ohne Login. Android und iPhone.">
 <link rel="canonical" href="https://schichtfuchs-dienstplan.de/">
+<link rel="icon" type="image/png" href="bilder/favicon-48.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Schichtfuchs – Dienstplan-App für Schichtteams">
 <meta property="og:description" content="Ein Knopf, und der Monat steht: automatischer Dienstplan für Handel, Gastro und Pflege. Kostenlos, offline, ohne Login.">
 <meta property="og:url" content="https://schichtfuchs-dienstplan.de/">
+<meta property="og:image" content="https://schichtfuchs-dienstplan.de/bilder/fuchs-profil.png">
 <meta property="og:locale" content="de_DE">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Schichtfuchs – Auto-Dienstplan", "applicationCategory": "BusinessApplication", "operatingSystem": "Android", "inLanguage": "de", "description": "Dienstplan-App: Schichtfuchs erstellt den Monatsplan für dein Team automatisch, mit Ruhezeiten, Pausen, Vertragsstunden, Urlaub und Wünschen. Offline, ohne Login, ohne Werbung.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://play.google.com/store/apps/details?id=de.schichtplan.automatik", "url": "https://schichtfuchs-dienstplan.de/", "author": {"@type": "Person", "name": "Hakan Aydin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Schichtfuchs – Auto-Dienstplan", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS", "inLanguage": "de", "description": "Dienstplan-App: Schichtfuchs erstellt den Monatsplan für dein Team automatisch, mit Ruhezeiten, Pausen, Vertragsstunden, Urlaub und Wünschen. Offline, ohne Login, ohne Werbung.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://play.google.com/store/apps/details?id=de.schichtplan.automatik", "url": "https://schichtfuchs-dienstplan.de/", "author": {"@type": "Person", "name": "Hakan Aydin"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie erstelle ich einen Dienstplan automatisch?", "acceptedAnswer": {"@type": "Answer", "text": "Du legst in Schichtfuchs Rollen, Mitarbeiter und Schicht-Vorlagen an und trägst Urlaub oder Wunschfrei ein. Dann tippst du auf „Monat planen“. Die App füllt den ganzen Monat nach deinen Regeln. Du prüfst den Plan und änderst ihn per Antippen."}}, {"@type": "Question", "name": "Beachtet die App Ruhezeiten, Pausen und die Höchstarbeitszeit?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Die Planung berücksichtigt Ruhezeiten, Pausen, die Höchstarbeitszeit, Vertragsstunden, Feiertage und persönliche Wünsche. Die Hinweise der App sind eine Orientierung und ersetzen keine Rechtsberatung."}}, {"@type": "Question", "name": "Für welche Branchen ist Schichtfuchs gedacht?", "acceptedAnswer": {"@type": "Answer", "text": "Für Teams mit Schichtdienst, zum Beispiel Einzelhandel und Filialen, Gastronomie, Pflege und Sicherheitsdienst. Rollen, Schichten und Regeln lassen sich in der App selbst anpassen."}}, {"@type": "Question", "name": "Brauche ich ein Konto oder Internet?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die App läuft ohne Login und ohne Konto beim Entwickler. Alles, was du einträgst, bleibt auf deinem Gerät. Nur wenn du Mitarbeiter-Geräte nutzen willst, gleichst du verschlüsselt über deine eigene Cloud ab."}}, {"@type": "Question", "name": "Was kostet die App?", "acceptedAnswer": {"@type": "Answer", "text": "Schichtfuchs ist kostenlos, ohne Werbung und ohne Nutzungsauswertung."}}, {"@type": "Question", "name": "Wie bekommt mein Team den Plan?", "acceptedAnswer": {"@type": "Answer", "text": "Du teilst den Plan als PDF, zum Beispiel per WhatsApp, oder druckst ihn aus. Auf Wunsch können Mitarbeiter ihren Plan auch auf dem eigenen Gerät ansehen und Urlaub oder Wunschfrei beantragen."}}, {"@type": "Question", "name": "Gibt es Hilfe in der App?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. In der App erklären zwölf kurze Videos die wichtigsten Schritte, von den Rollen über den Urlaubsplaner bis zum Planen und Prüfen des Monats."}}]}</script>
 <meta name="msvalidate.01" content="7D0FAB304E0B815EA4FBEB448A809F2B">
 </head>
-<body>
+<body class="start">
 <header class="kopf">
-  <a class="marke" href="./">🦊 Schichtfuchs</a>
-  <nav><a href="was-ist-schichtfuchs.html">Was ist Schichtfuchs?</a><a href="ki-hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+  <a class="marke" href="./"><img src="bilder/favicon-48.png" alt="" width="42" height="42"> Schichtfuchs</a>
+  <nav><a href="was-ist-schichtfuchs.html">Was ist Schichtfuchs?</a><a href="ki-hilfe.html">Hilfe</a></nav>
 </header>
 <main>
-<h1>Schichtfuchs – die Dienstplan-App, die den Schichtplan automatisch erstellt</h1>
-<p>Ein Knopf, und der Monat steht. Schichtfuchs plant den Dienstplan für dein Team nach deinen Regeln, du prüfst ihn und änderst ihn per Antippen. Für Handel und Filialen, Gastronomie, Pflege, Sicherheitsdienst, Baustelle und mehr. Kostenlos, ohne Werbung, ohne Login.</p>
-<p><a href="https://play.google.com/store/apps/details?id=de.schichtplan.automatik"><img src="google-play-badge.png" alt="Jetzt bei Google Play laden" width="155" height="60"></a></p>
-<p class="leise">Für Android. Eine iPhone-Version ist in Planung.</p>
+<div class="hero">
+  <div>
+    <h1>Der Dienstplan für dein Team. <span>Ein Knopf, und der Monat steht.</span></h1>
+    <p class="lead">Schichtfuchs plant den Schichtplan nach deinen Regeln. Ruhezeiten, Pausen, Urlaub und Wünsche sind schon drin. Du prüfst und änderst per Antippen. Kostenlos, ohne Werbung, ohne Login.</p>
+    <div class="stores"><a href="https://play.google.com/store/apps/details?id=de.schichtplan.automatik"><img src="google-play-badge.png" alt="Jetzt bei Google Play laden" width="155" height="60"></a><a class="storeknopf" href="https://apps.apple.com/app/id6846762480" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Laden im</small><b>App Store</b></span></a></div><p class="hinweis">Deutsche iPhone-Version kommt noch.</p>
+  </div>
+  <div class="hero-bild">
+    <div class="handy "><img src="bilder/wochenplan.webp" alt="Wochenplan in der Schichtfuchs-App" loading="lazy"></div>
+    <img class="fuchs" src="bilder/fuchs.webp" alt="Das Schichtfuchs-Maskottchen zwinkert" width="340" height="340">
+  </div>
+</div>
 
-<h2>Was die App kann</h2>
-<ul>
-  <li>Monatsplan automatisch erstellen, nach Regeln wie Ruhezeiten, Pausen, Höchstarbeitszeit, Vertragsstunden und Wünschen</li>
-  <li>Soll-, Ist-Stunden und Saldo für jede Person</li>
-  <li>Urlaub, Krankheit und Wunschfrei eintragen, Urlaubsplaner fürs ganze Jahr</li>
-  <li>Feiertage und Schulferien für alle Bundesländer</li>
-  <li>Mitarbeiter deaktivieren und wieder aktivieren, ohne sie zu löschen</li>
-  <li>Feiertagswoche: Schichten nur für eine Woche auf andere Tage legen</li>
-  <li>Schichten und Urlaub kopieren, ausschneiden, einfügen und per Ziehen verschieben</li>
-  <li>Urlaubsanträge als PDF, eine Seite pro Person</li>
-  <li>Auf Wunsch Mitarbeiter-Geräte: Plan ansehen, Zeiten stempeln, Urlaub und Wunschfrei beantragen</li>
-  <li>Anträge genehmigen; offene Anträge stehen schon im Urlaubsplaner</li>
-  <li>Auch ohne Laden, z. B. auf der Baustelle: nur Arbeitszeiten, keine Öffnungszeiten</li>
-  <li>Stunden-Tabelle als Excel-Datei für das Steuerbüro</li>
-  <li>Mehrere Filialen auf einem Gerät</li>
-  <li>Pläne als PDF teilen oder drucken, auf Wunsch mit Passwort</li>
-  <li>Zwölf Erklärvideos direkt in der App</li>
-</ul>
+<section>
+  <h2>So einfach geht’s</h2>
+  <p class="unter">Drei Schritte, dann hängt der Plan.</p>
+  <div class="schritte">
+    <div class="schritt"><span class="zahl">1</span><h3>Team und Regeln eintragen</h3><p>Ein Start-Assistent richtet Rollen, Schichten und Zeiten für deine Branche ein.</p><div class="handy "><img src="bilder/start.webp" alt="Start-Assistent der App" loading="lazy"></div></div>
+    <div class="schritt"><span class="zahl">2</span><h3>„Monat planen“ tippen</h3><p>Die App füllt den ganzen Monat. Fair verteilt, mit Ruhezeiten und Pausen.</p><div class="handy "><img src="bilder/uebersicht.webp" alt="Übersicht über den geplanten Monat" loading="lazy"></div></div>
+    <div class="schritt"><span class="zahl">3</span><h3>Prüfen, ändern, teilen</h3><p>Schicht antippen und ändern. Dann als PDF teilen, zum Beispiel per WhatsApp.</p><div class="handy "><img src="bilder/urlaub.webp" alt="Urlaubsplaner in der App" loading="lazy"></div></div>
+  </div>
+</section>
 
-<h2>Für wen ist Schichtfuchs?</h2>
-<p>Für alle, die einen Schichtplan oder Dienstplan für ein Team erstellen müssen: Filialleiter und Teamleiter im Einzelhandel, Inhaber in der Gastronomie, Stationsleitungen in der Pflege, Einsatzleiter im Sicherheitsdienst. Ein Start-Assistent stellt Rollen, Schichten und Öffnungszeiten passend zur Branche ein.</p>
+<section>
+  <h2>Den ganzen Monat im Blick</h2>
+  <p class="unter">Soll, Ist und Saldo für jede Person. Probleme werden rot markiert.</p>
+  <div class="breitbild"><div class="handy "><img src="bilder/monatsplan.webp" alt="Monatsplan mit Schichten, Soll- und Ist-Stunden" loading="lazy"></div></div>
+</section>
 
-<p>Mehr für deine Branche: <a href="dienstplan-app-gastronomie.html">Gastronomie</a> · <a href="dienstplan-app-pflege.html">Pflege</a> · <a href="dienstplan-app-einzelhandel.html">Einzelhandel</a> · <a href="schichtfuchs-oder-excel.html">Schichtfuchs oder Excel?</a> · <a href="dienstplan-einzelhandel-erstellen.html">Dienstplan erstellen</a> · <a href="ruhezeit-pausen-dienstplan.html">Ruhezeit und Pausen</a></p>
+<section>
+  <h2>Was Schichtfuchs kann</h2>
+  <p class="unter">Weniger Tipparbeit, mehr Zeit fürs Team.</p>
+  <div class="kacheln">
+    <div class="kachel"><div class="sym">⏱️</div><h3>Ruhezeit und Pausen</h3><p>Die App achtet auf Ruhezeiten, Pausen und die Höchstarbeitszeit.</p></div>
+    <div class="kachel"><div class="sym">⚖️</div><h3>Fair verteilt</h3><p>Frühdienst, Spätdienst und Samstage gerecht auf alle verteilt.</p></div>
+    <div class="kachel"><div class="sym">🌴</div><h3>Urlaub und Wunschfrei</h3><p>Urlaubsplaner fürs ganze Jahr, Feiertage und Ferien für alle Bundesländer.</p></div>
+    <div class="kachel"><div class="sym">📲</div><h3>Stempeln am Handy</h3><p>Auf Wunsch sehen Mitarbeiter ihren Plan, stempeln und beantragen Urlaub.</p></div>
+    <div class="kachel"><div class="sym">📄</div><h3>PDF und Excel</h3><p>Plan als PDF teilen oder drucken, Stunden als Excel fürs Steuerbüro.</p></div>
+    <div class="kachel"><div class="sym">🎬</div><h3>Erklärvideos in der App</h3><p>Zwölf kurze Videos zeigen die wichtigsten Schritte.</p></div>
+  </div>
+</section>
 
-<h2>Deine Daten bleiben bei dir</h2>
-<p>Ohne Cloud bleibt alles, was du einträgst, auf deinem Gerät. Es gibt kein Konto beim Entwickler, keine Werbung und keine Nutzungsauswertung. Wenn du Mitarbeiter-Geräte nutzt, werden die Daten verschlüsselt über deine eigene Cloud (Nextcloud empfohlen, oder Google Drive) abgeglichen. Mehr dazu steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+<section>
+  <h2>Gerecht und mit genug Leuten</h2>
+  <p class="unter">Eine Übersicht zeigt, wer wie viele Früh-, Spät- und Samstagsdienste hat.</p>
+  <div class="zwei">
+    <figure><div class="handy quer"><img src="bilder/fairness.webp" alt="Fairness-Übersicht pro Person" loading="lazy"></div><figcaption>Fairness pro Person</figcaption></figure>
+    <figure><div class="handy quer"><img src="bilder/besetzung.webp" alt="Besetzung pro Stunde" loading="lazy"></div><figcaption>Besetzung pro Stunde</figcaption></figure>
+  </div>
+</section>
 
-<h2>Häufige Fragen</h2>
-<h3>Wie erstelle ich einen Dienstplan automatisch?</h3>
-<p>Du legst in Schichtfuchs Rollen, Mitarbeiter und Schicht-Vorlagen an und trägst Urlaub oder Wunschfrei ein. Dann tippst du auf „Monat planen“. Die App füllt den ganzen Monat nach deinen Regeln. Du prüfst den Plan und änderst ihn per Antippen.</p>
-<h3>Beachtet die App Ruhezeiten, Pausen und die Höchstarbeitszeit?</h3>
-<p>Ja. Die Planung berücksichtigt Ruhezeiten, Pausen, die Höchstarbeitszeit, Vertragsstunden, Feiertage und persönliche Wünsche. Die Hinweise der App sind eine Orientierung und ersetzen keine Rechtsberatung.</p>
-<h3>Für welche Branchen ist Schichtfuchs gedacht?</h3>
-<p>Für Teams mit Schichtdienst, zum Beispiel Einzelhandel und Filialen, Gastronomie, Pflege und Sicherheitsdienst. Rollen, Schichten und Regeln lassen sich in der App selbst anpassen.</p>
-<h3>Brauche ich ein Konto oder Internet?</h3>
-<p>Nein. Die App läuft ohne Login und ohne Konto beim Entwickler. Alles, was du einträgst, bleibt auf deinem Gerät. Nur wenn du Mitarbeiter-Geräte nutzen willst, gleichst du verschlüsselt über deine eigene Cloud ab.</p>
-<h3>Was kostet die App?</h3>
-<p>Schichtfuchs ist kostenlos, ohne Werbung und ohne Nutzungsauswertung.</p>
-<h3>Wie bekommt mein Team den Plan?</h3>
-<p>Du teilst den Plan als PDF, zum Beispiel per WhatsApp, oder druckst ihn aus. Auf Wunsch können Mitarbeiter ihren Plan auch auf dem eigenen Gerät ansehen und Urlaub oder Wunschfrei beantragen.</p>
-<h3>Gibt es Hilfe in der App?</h3>
-<p>Ja. In der App erklären zwölf kurze Videos die wichtigsten Schritte, von den Rollen über den Urlaubsplaner bis zum Planen und Prüfen des Monats.</p>
+<section>
+  <h2>Für jede Branche</h2>
+  <p class="unter">Rollen, Schichten und Regeln passt du in der App selbst an.</p>
+  <div class="branchen">
+    <a href="dienstplan-app-einzelhandel.html">🛒 Einzelhandel</a><a href="dienstplan-app-gastronomie.html">🍽️ Gastronomie</a><a href="dienstplan-app-pflege.html">🩺 Pflege</a><a href="schichtfuchs-oder-excel.html">📊 Schichtfuchs oder Excel?</a><a href="dienstplan-einzelhandel-erstellen.html">📝 Dienstplan erstellen</a><a href="ruhezeit-pausen-dienstplan.html">😴 Ruhezeit und Pausen</a>
+  </div>
+</section>
 
-<p>Wie die Planung im Detail funktioniert, steht auf der Seite <a href="ki-hilfe.html">So funktioniert Schichtfuchs</a>.</p>
+<section>
+  <div class="daten"><h2 style="margin:0">🔒 Deine Daten bleiben bei dir</h2>
+  <p>Ohne Cloud bleibt alles auf deinem Gerät. Kein Konto beim Entwickler, keine Werbung, keine Nutzungsauswertung. Mehr steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></div>
+</section>
 
-<h2>Kontakt</h2>
-<p>Fragen, Ideen oder ein Fehler gefunden? Schreib mir: <a href="mailto:hakanturk256@gmail.com">hakanturk256@gmail.com</a></p>
+<section>
+  <h2>Häufige Fragen</h2>
+  <p class="unter"></p>
+<details><summary>Wie erstelle ich einen Dienstplan automatisch?</summary><p>Du legst in Schichtfuchs Rollen, Mitarbeiter und Schicht-Vorlagen an und trägst Urlaub oder Wunschfrei ein. Dann tippst du auf „Monat planen“. Die App füllt den ganzen Monat nach deinen Regeln. Du prüfst den Plan und änderst ihn per Antippen.</p></details>
+<details><summary>Beachtet die App Ruhezeiten, Pausen und die Höchstarbeitszeit?</summary><p>Ja. Die Planung berücksichtigt Ruhezeiten, Pausen, die Höchstarbeitszeit, Vertragsstunden, Feiertage und persönliche Wünsche. Die Hinweise der App sind eine Orientierung und ersetzen keine Rechtsberatung.</p></details>
+<details><summary>Für welche Branchen ist Schichtfuchs gedacht?</summary><p>Für Teams mit Schichtdienst, zum Beispiel Einzelhandel und Filialen, Gastronomie, Pflege und Sicherheitsdienst. Rollen, Schichten und Regeln lassen sich in der App selbst anpassen.</p></details>
+<details><summary>Brauche ich ein Konto oder Internet?</summary><p>Nein. Die App läuft ohne Login und ohne Konto beim Entwickler. Alles, was du einträgst, bleibt auf deinem Gerät. Nur wenn du Mitarbeiter-Geräte nutzen willst, gleichst du verschlüsselt über deine eigene Cloud ab.</p></details>
+<details><summary>Was kostet die App?</summary><p>Schichtfuchs ist kostenlos, ohne Werbung und ohne Nutzungsauswertung.</p></details>
+<details><summary>Wie bekommt mein Team den Plan?</summary><p>Du teilst den Plan als PDF, zum Beispiel per WhatsApp, oder druckst ihn aus. Auf Wunsch können Mitarbeiter ihren Plan auch auf dem eigenen Gerät ansehen und Urlaub oder Wunschfrei beantragen.</p></details>
+<details><summary>Gibt es Hilfe in der App?</summary><p>Ja. In der App erklären zwölf kurze Videos die wichtigsten Schritte, von den Rollen über den Urlaubsplaner bis zum Planen und Prüfen des Monats.</p></details>
+  <p style="text-align:center">Wie die Planung im Detail funktioniert: <a href="ki-hilfe.html">So funktioniert Schichtfuchs</a></p>
+</section>
 
+<section>
+  <div class="endblock"><h2>Jetzt kostenlos ausprobieren</h2>
+  <p>Für Android und iPhone.</p>
+  <div class="stores"><a href="https://play.google.com/store/apps/details?id=de.schichtplan.automatik"><img src="google-play-badge.png" alt="Jetzt bei Google Play laden" width="155" height="60"></a><a class="storeknopf" href="https://apps.apple.com/app/id6846762480" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Laden im</small><b>App Store</b></span></a></div><p class="hinweis">Deutsche iPhone-Version kommt noch.</p></div>
+</section>
+
+<section style="text-align:center"><h2>Kontakt</h2>
+<p>Fragen, Ideen oder ein Fehler gefunden? Schreib mir: <a href="mailto:hakanturk256@gmail.com">hakanturk256@gmail.com</a></p></section>
 </main>
 <footer>
-<div class="stores"><a href="https://play.google.com/store/apps/details?id=de.schichtplan.automatik"><img src="google-play-badge.png" alt="Jetzt bei Google Play laden" width="155" height="60"></a><span class="storeknopf aus" title="Die iPhone-Version folgt in Kürze">App Store · folgt in Kürze</span></div>
-<div class="social">Folge uns: <a href="https://www.instagram.com/schichtfuchs.dienstplan/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597600775994" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@schichtfuchs_dienstplan" rel="noopener">TikTok</a></div>
-Schichtfuchs · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+
+<div class="social"><a class="s-ig" href="https://www.instagram.com/schichtfuchs.dienstplan/" rel="noopener" aria-label="Schichtfuchs bei Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none"/></svg></a><a class="s-fb" href="https://www.facebook.com/profile.php?id=61597600775994" rel="noopener" aria-label="Schichtfuchs bei Facebook"><svg viewBox="0 0 24 24"><path fill="#fff" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.600-1.500H16.700V4.400c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.400-4 4.100v2.100H7.600v3h2.700V21z"/></svg></a><a class="s-tt" href="https://www.tiktok.com/@schichtfuchs_dienstplan" rel="noopener" aria-label="Schichtfuchs bei TikTok"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"><path d="M15.500 3.500c.3 2.400 1.800 4 4 4.200" stroke="#25f4ee" transform="translate(-.8 .8)"/><path d="M15.500 3.500v10.200a4.200 4.200 0 1 1-4.200-4.200" stroke="#25f4ee" transform="translate(-.8 .8)"/><path d="M15.500 3.500c.3 2.400 1.800 4 4 4.200" stroke="#fe2c55" transform="translate(.8 -.4)"/><path d="M15.500 3.500v10.200a4.200 4.200 0 1 1-4.200-4.200" stroke="#fe2c55" transform="translate(.8 -.4)"/><path d="M15.500 3.500c.3 2.400 1.800 4 4 4.200M15.500 3.500v10.200a4.200 4.200 0 1 1-4.200-4.200" stroke="#fff"/></svg></a></div>
+<div class="rechtlich">Schichtfuchs · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></div></footer>
 </body>
 </html>
