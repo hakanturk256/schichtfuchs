@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="40" viewBox="0 0 130 40" role="img" aria-label="Windows – Bald für">
+  <rect x=".5" y=".5" width="129" height="39" rx="7" fill="#000" stroke="#a6a6a6"/>
+  <g fill="#fff" transform="translate(10 10)"><rect width="9.2" height="9.2"/><rect x="10.8" width="9.2" height="9.2"/><rect y="10.8" width="9.2" height="9.2"/><rect x="10.8" y="10.8" width="9.2" height="9.2"/></g>
+  <text x="44" y="16" fill="#fff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Bald für</text>
+  <text x="44" y="31" fill="#fff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600">Windows</text>
+</svg>
