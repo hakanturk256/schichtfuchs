@@ -50,6 +50,8 @@ body.start main{max-width:68rem;background:none;border:0;padding:0}
 .hero p.lead{font-size:1.2rem;color:#dfe5f5;margin-top:1em}
 .hero .stores{justify-content:flex-start;margin-top:22px;gap:8px}
 .hero .stores img{height:42px}
+.stores img[src*="google-play"]{height:75px;margin:-8px -8px}
+.hero .stores img[src*="google-play"]{height:54px;margin:-6px -6px}
 .hero .hinweis{margin:6px 0 0}
 .hero-bild{position:relative;display:flex;justify-content:center}
 .fuchs{width:min(340px,70%);border-radius:50%;border:5px solid var(--orange);box-shadow:0 12px 40px #000a;position:relative;z-index:2;margin-top:90px;margin-left:-70px;align-self:flex-end}
