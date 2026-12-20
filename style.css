@@ -103,7 +103,7 @@ details p{margin:.6em 0 0;color:#dfe5f5}
 @media (max-width:780px){.zwei{grid-template-columns:1fr}}
 .zwei .handy:not(.quer){width:min(290px,100%);margin:0 auto}
 
-.win-hinweis{max-width:560px;width:calc(100% - 32px);border:none;border-radius:16px;padding:24px 26px;box-shadow:0 10px 40px rgba(0,0,0,.35);line-height:1.5;color:#1d1d1f}
+.win-hinweis{background:#fff;max-width:560px;width:calc(100% - 32px);border:none;border-radius:16px;padding:24px 26px;box-shadow:0 10px 40px rgba(0,0,0,.35);line-height:1.5;color:#1d1d1f}
 .win-hinweis::backdrop{background:rgba(0,0,0,.55)}
 .win-hinweis h2{margin:0 0 10px;font-size:1.4rem}
 .win-hinweis ol{padding-left:22px;margin:0 0 12px}
