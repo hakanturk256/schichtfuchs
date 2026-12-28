@@ -1,0 +1,44 @@
+# Schichtfuchs
+
+> Schichtfuchs ist eine deutschsprachige Dienstplan- und Schichtplan-App. Sie erstellt den Monatsplan für ein Team automatisch nach einstellbaren Regeln; der Nutzer prüft ihn und ändert ihn per Antippen. Derzeit kostenlos, ohne Werbung, ohne Login.
+
+## Was die App kann
+
+- Monatsplan automatisch erstellen; von Hand fixierte Schichten bleiben erhalten
+- Ruhezeit, Pausen, tägliche Höchstarbeitszeit, Feiertage und Jugendschutz berücksichtigen
+- Vertragsstunden: Soll, Ist und Saldo je Person
+- Urlaub, Krankheit, Wunschfrei und persönliche Wünsche
+- Rollen: wer welche Schicht übernehmen darf
+- Plan als PDF teilen oder drucken
+- Auf Wunsch Mitarbeiter-Geräte: Plan ansehen, Zeiten stempeln, Urlaub beantragen (verschlüsselter Abgleich über eine Cloud des Chefs)
+
+## Für wen
+
+Kleine und mittlere Teams mit Schichtdienst (etwa bis 20 Personen), zum Beispiel Einzelhandel, Gastronomie, Pflege und Sicherheitsdienst.
+
+## Grenzen
+
+- Keine Rechtsberatung und keine Lohnabrechnung
+- Voreinstellungen für Deutschland (deutsches Arbeitszeitrecht, Feiertage der Bundesländer)
+
+## Laden
+
+- [Android (Google Play)](https://play.google.com/store/apps/details?id=de.schichtplan.automatik)
+- [iPhone (App Store)](https://apps.apple.com/app/id6846762480)
+- [Windows (Microsoft Store)](https://apps.microsoft.com/detail/9P0ZDXGGL55C)
+- [Windows (direkter Download)](https://github.com/hakanturk256/schichtfuchs/releases/latest/download/Schichtfuchs_Setup.exe)
+
+## Seiten
+
+- [Startseite](https://schichtfuchs-dienstplan.de/)
+- [Was ist Schichtfuchs?](https://schichtfuchs-dienstplan.de/was-ist-schichtfuchs.html)
+- [Ausführliche Hilfe für KI-Assistenten](https://schichtfuchs-dienstplan.de/ki-hilfe.html)
+- [Dienstplan-App für Gastronomie](https://schichtfuchs-dienstplan.de/dienstplan-app-gastronomie.html)
+- [Dienstplan-App für die Pflege](https://schichtfuchs-dienstplan.de/dienstplan-app-pflege.html)
+- [Dienstplan-App für den Einzelhandel](https://schichtfuchs-dienstplan.de/dienstplan-app-einzelhandel.html)
+- [Schichtfuchs oder Excel?](https://schichtfuchs-dienstplan.de/schichtfuchs-oder-excel.html)
+- [Dienstplan im Einzelhandel erstellen](https://schichtfuchs-dienstplan.de/dienstplan-einzelhandel-erstellen.html)
+- [Ruhezeit und Pausen im Dienstplan](https://schichtfuchs-dienstplan.de/ruhezeit-pausen-dienstplan.html)
+- [Datenschutzerklärung](https://schichtfuchs-dienstplan.de/datenschutz.html)
+- [Nutzungsbedingungen](https://schichtfuchs-dienstplan.de/nutzungsbedingungen.html)
+- [Impressum](https://schichtfuchs-dienstplan.de/impressum.html)
