@@ -24,7 +24,7 @@ Kleine und mittlere Teams mit Schichtdienst (etwa bis 20 Personen), zum Beispiel
 ## Laden
 
 - [Android (Google Play)](https://play.google.com/store/apps/details?id=de.schichtplan.automatik)
-- [iPhone (App Store)](https://apps.apple.com/app/id6846762480)
+- [iPhone und Mac (App Store)](https://apps.apple.com/app/id6846762480)
 - [Windows (Microsoft Store)](https://apps.microsoft.com/detail/9P0ZDXGGL55C)
 - [Windows (direkter Download)](https://github.com/hakanturk256/schichtfuchs/releases/latest/download/Schichtfuchs_Setup.exe)
 
