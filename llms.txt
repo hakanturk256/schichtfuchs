@@ -30,6 +30,7 @@ Kleine und mittlere Teams mit Schichtdienst (etwa bis 20 Personen), zum Beispiel
 ## Seiten
 
 - [Startseite](https://schichtfuchs-dienstplan.de/)
+- [Dienstplan automatisch erstellen, kostenlos](https://schichtfuchs-dienstplan.de/dienstplan-automatisch-erstellen-kostenlos.html)
 - [Was ist Schichtfuchs?](https://schichtfuchs-dienstplan.de/was-ist-schichtfuchs.html)
 - [Ausführliche Hilfe für KI-Assistenten](https://schichtfuchs-dienstplan.de/ki-hilfe.html)
 - [Dienstplan-App für Gastronomie](https://schichtfuchs-dienstplan.de/dienstplan-app-gastronomie.html)
